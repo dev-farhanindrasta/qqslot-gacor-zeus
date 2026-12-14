@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, Heart } from "lucide-react";
 import { PhotoFrame } from "./PhotoFrame";
 import { useReducedMotion } from "../hooks/useReducedMotion";
 
@@ -75,7 +75,12 @@ export function BirthdayHero({
               {recipientName}
             </p>
             <h1 className="mt-4 font-serif text-[clamp(2.5rem,7vw,4.5rem)] leading-[1.06] font-normal tracking-[-0.02em] text-ink">
-              {greeting}
+              {greeting}{" "}
+              <Heart
+                className="inline-block h-[0.65em] w-[0.65em] -translate-y-[0.06em] fill-accent/20 text-accent"
+                strokeWidth={1.5}
+                aria-hidden="true"
+              />
             </h1>
             <p className="mt-5 max-w-[44ch] text-[16px] leading-[1.75] text-muted sm:text-[17px]">
               {subtitle}
